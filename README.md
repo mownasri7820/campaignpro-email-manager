@@ -2,6 +2,12 @@
 
 CampaignPro is a full-stack bulk email marketing platform built with **Spring Boot 3.5.4 (Java 21)**, **MongoDB Atlas**, **Spring Security + JWT**, and **React + TypeScript + Redux Toolkit + TailwindCSS**.
 
+## Live Deployment & API Documentation
+- **Live Web Application:** http://65.2.75.232
+- **Swagger API Documentation:** http://65.2.75.232/swagger-ui/index.html
+- **GitHub Repository:** https://github.com/mownasri7820/campaignpro-email-manager
+- **Cloud Infrastructure:** AWS EC2 (Ubuntu) + Docker + Nginx Reverse Proxy + MongoDB Atlas
+
 ## Features
 - **User & Role Management**: JWT-based authentication, profile updates, and Role-Based Access Control (`ROLE_USER`, `ROLE_ADMIN`).
 - **Centralized Contact Management**: Full CRUD, search & group filtering, CSV bulk upload, and 1-click unsubscribe compliance.
